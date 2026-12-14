@@ -40,4 +40,4 @@ node lab.mjs live revised holdout.json
 
 Only the ticket text goes into the prompt; the expected label stays local. Any output other than exactly one permitted label, after trimming whitespace, is counted as a miss. This lab does not claim production accuracy. A live API run has not been performed as part of the initial implementation.
 
-The original examples were reviewed and manually tested by Juliane. The Node.js implementation, tests, and documentation were prepared with AI assistance.
+The original examples were reviewed and manually tested by Juliane.
