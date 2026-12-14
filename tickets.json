@@ -1,0 +1,8 @@
+[
+  {"text":"I reset my password, but I still can't sign in.","expected_category":"account_access"},
+  {"text":"I got a new phone and can't get the verification code for my account.","expected_category":"account_access"},
+  {"text":"My statement shows two charges for the same subscription renewal.","expected_category":"billing"},
+  {"text":"I downgraded my plan last month, but my latest invoice still shows the old price.","expected_category":"billing"},
+  {"text":"The app closes every time I try to attach a photo.","expected_category":"technical_issue"},
+  {"text":"The dashboard loads, but exporting a report gives me a blank file.","expected_category":"technical_issue"}
+]
