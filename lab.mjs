@@ -6,9 +6,19 @@ export const ENDPOINT = 'https://api.anthropic.com/v1/messages';
 const instruction = 'Classify the support ticket below. Reply with exactly one label: account_access, billing, or technical_issue. Do not explain your answer.';
 const accessRule = 'Use account_access when the main problem is signing in, recovering an account, or completing account verification, even if it sounds like a technical failure.';
 
+const labelGuide = [
+  'Label meanings:',
+  '- account_access: the person cannot sign in, recover an account, or complete account verification.',
+  '- billing: charges, invoices, refunds, plan prices, seats, or payment methods.',
+  '- technical_issue: the person can use the product, but a feature crashes, shows wrong data, loses settings, or does not display or behave as expected.',
+].join('\n');
+
+export const VARIANTS = Object.freeze(['baseline', 'revised', 'described']);
+
 export function buildPrompt(text, variant) {
-  if (!['baseline', 'revised'].includes(variant)) throw new Error('Unknown prompt variant');
-  return [instruction, ...(variant === 'revised' ? [accessRule] : []), `Ticket: ${text}`].join('\n\n');
+  if (!VARIANTS.includes(variant)) throw new Error('Unknown prompt variant');
+  const extra = { baseline: [], revised: [accessRule], described: [accessRule, labelGuide] }[variant];
+  return [instruction, ...extra, `Ticket: ${text}`].join('\n\n');
 }
 
 export function validateTickets(input) {
@@ -59,7 +69,7 @@ export function makeClaudePredictor({ apiKey, model, variant, fetchImpl = fetch 
 async function main(args) {
   const [mode, ...options] = args;
   if (!mode || mode === '--help') {
-    console.log('Usage: node lab.mjs offline | live <baseline|revised> [tickets-file]');
+    console.log(`Usage: node lab.mjs offline | live <${VARIANTS.join('|')}> [tickets-file]`);
     return;
   }
   if (mode === 'offline' && options.length === 0) {
@@ -69,7 +79,7 @@ async function main(args) {
     console.log(JSON.stringify({ mode: 'offline demo, fixed sample predictions; no API calls', ...(await evaluate(tickets, () => demoLabels[cursor++])) }, null, 2));
     return;
   }
-  if (mode === 'live' && ['baseline', 'revised'].includes(options[0]) && options.length <= 2) {
+  if (mode === 'live' && VARIANTS.includes(options[0]) && options.length <= 2) {
     const [variant, path] = options;
     const tickets = JSON.parse(await readFile(path ?? new URL('./tickets.json', import.meta.url), 'utf8'));
     const predict = makeClaudePredictor({ apiKey: process.env.ANTHROPIC_API_KEY, model: process.env.ANTHROPIC_MODEL, variant });

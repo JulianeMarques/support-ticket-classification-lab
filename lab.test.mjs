@@ -2,6 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFile } from 'node:fs/promises';
 import { spawnSync } from 'node:child_process';
+import { fileURLToPath } from 'node:url';
 import { LABELS, ENDPOINT, buildPrompt, validateTickets, parseLabel, evaluate, makeClaudePredictor } from './lab.mjs';
 
 const tickets = JSON.parse(await readFile(new URL('./tickets.json', import.meta.url), 'utf8'));
@@ -69,11 +70,21 @@ test('the CLI runs offline without credentials and rejects live mode without the
   const env = { ...process.env };
   delete env.ANTHROPIC_API_KEY;
   delete env.ANTHROPIC_MODEL;
-  const run = (...args) => spawnSync(process.execPath, [path.pathname, ...args], { env, encoding: 'utf8' });
+  const run = (...args) => spawnSync(process.execPath, [fileURLToPath(path), ...args], { env, encoding: 'utf8' });
   const offline = run('offline');
   assert.equal(offline.status, 0, offline.stderr);
   assert.equal(JSON.parse(offline.stdout).correct, 5);
   const live = run('live', 'revised');
   assert.equal(live.status, 1);
   assert.match(live.stderr, /Set ANTHROPIC_API_KEY and ANTHROPIC_MODEL/);
+});
+
+
+test('the described prompt adds exactly one guide after the account-access rule', () => {
+  const text = tickets[4].text;
+  const described = buildPrompt(text, 'described');
+  const sections = described.split('\n\n');
+  assert.equal(sections.length, 4);
+  assert.deepEqual(sections[2].split('\n').map(line => line.split(':')[0]), ['Label meanings', '- account_access', '- billing', '- technical_issue']);
+  assert.equal(sections.filter((_, i) => i !== 2).join('\n\n'), buildPrompt(text, 'revised'));
 });
