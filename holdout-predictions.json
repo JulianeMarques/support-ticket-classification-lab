@@ -1,0 +1,33 @@
+{
+  "note": "Scripted offline predictions used to demonstrate the comparator. They are not model results.",
+  "variants": {
+    "baseline": {
+      "h01": "technical_issue",
+      "h02": "account_access",
+      "h03": "technical_issue",
+      "h04": "account_access",
+      "h05": "billing",
+      "h06": "billing",
+      "h07": "billing",
+      "h08": "billing",
+      "h09": "technical_issue",
+      "h10": "technical_issue",
+      "h11": "technical_issue",
+      "h12": "technical_issue"
+    },
+    "revised": {
+      "h01": "account_access",
+      "h02": "account_access",
+      "h03": "account_access",
+      "h04": "account_access",
+      "h05": "billing",
+      "h06": "billing",
+      "h07": "account_access",
+      "h08": "billing",
+      "h09": "technical_issue",
+      "h10": "technical_issue",
+      "h11": "technical_issue",
+      "h12": "technical_issue"
+    }
+  }
+}

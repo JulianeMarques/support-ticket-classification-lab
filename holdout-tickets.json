@@ -1,0 +1,14 @@
+[
+  {"id":"h01","text":"I enter my email and password, but the page just reloads the sign-in form without any error."},
+  {"id":"h02","text":"My account was locked after too many login attempts and I need it unlocked."},
+  {"id":"h03","text":"The identity verification step keeps rejecting a photo of my driver's license, so I can't finish setting up my account."},
+  {"id":"h04","text":"I no longer have access to the email on my account, so I can't receive the password reset link."},
+  {"id":"h05","text":"I was charged for a yearly plan even though I canceled during the free trial."},
+  {"id":"h06","text":"My receipt shows the wrong tax amount for my state."},
+  {"id":"h07","text":"I updated my credit card in August, but this month the payment went to the old card and failed."},
+  {"id":"h08","text":"The promo code for 20% off was accepted at checkout, but the discount isn't on my invoice."},
+  {"id":"h09","text":"Since the last update, the mobile app freezes on the splash screen for about a minute before opening."},
+  {"id":"h10","text":"When I upload a CSV with more than 500 rows, the import stops at 62% with no error message."},
+  {"id":"h11","text":"Notifications arrive on my desktop but never on my Android phone, even though they're enabled on both."},
+  {"id":"h12","text":"The search results page shows garbled characters instead of accented letters in customer names."}
+]
