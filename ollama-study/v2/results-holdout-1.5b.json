@@ -1,0 +1,176 @@
+{
+  "baseline": {
+    "correct": 19,
+    "total": 24,
+    "byClass": {
+      "account_access": 8,
+      "billing": 6,
+      "technical_issue": 5
+    },
+    "invalid": 0,
+    "callErrors": 0,
+    "misses": [
+      {
+        "id": "t10",
+        "expected": "billing",
+        "actual": "account_access",
+        "correct": false,
+        "failure": null,
+        "raw": "account_access",
+        "stop": "stop"
+      },
+      {
+        "id": "t11",
+        "expected": "billing",
+        "actual": "account_access",
+        "correct": false,
+        "failure": null,
+        "raw": "account_access",
+        "stop": "stop"
+      },
+      {
+        "id": "t18",
+        "expected": "technical_issue",
+        "actual": "account_access",
+        "correct": false,
+        "failure": null,
+        "raw": "account_access",
+        "stop": "stop"
+      },
+      {
+        "id": "t22",
+        "expected": "technical_issue",
+        "actual": "account_access",
+        "correct": false,
+        "failure": null,
+        "raw": "account_access",
+        "stop": "stop"
+      },
+      {
+        "id": "t24",
+        "expected": "technical_issue",
+        "actual": "account_access",
+        "correct": false,
+        "failure": null,
+        "raw": "account_access",
+        "stop": "stop"
+      }
+    ]
+  },
+  "revised": {
+    "correct": 20,
+    "total": 24,
+    "byClass": {
+      "account_access": 8,
+      "billing": 8,
+      "technical_issue": 4
+    },
+    "invalid": 0,
+    "callErrors": 0,
+    "misses": [
+      {
+        "id": "t18",
+        "expected": "technical_issue",
+        "actual": "account_access",
+        "correct": false,
+        "failure": null,
+        "raw": "account_access",
+        "stop": "stop"
+      },
+      {
+        "id": "t21",
+        "expected": "technical_issue",
+        "actual": "billing",
+        "correct": false,
+        "failure": null,
+        "raw": "billing",
+        "stop": "stop"
+      },
+      {
+        "id": "t22",
+        "expected": "technical_issue",
+        "actual": "account_access",
+        "correct": false,
+        "failure": null,
+        "raw": "account_access",
+        "stop": "stop"
+      },
+      {
+        "id": "t24",
+        "expected": "technical_issue",
+        "actual": "account_access",
+        "correct": false,
+        "failure": null,
+        "raw": "account_access",
+        "stop": "stop"
+      }
+    ]
+  },
+  "described": {
+    "correct": 18,
+    "total": 24,
+    "byClass": {
+      "account_access": 8,
+      "billing": 8,
+      "technical_issue": 2
+    },
+    "invalid": 0,
+    "callErrors": 0,
+    "misses": [
+      {
+        "id": "t18",
+        "expected": "technical_issue",
+        "actual": "account_access",
+        "correct": false,
+        "failure": null,
+        "raw": "account_access",
+        "stop": "stop"
+      },
+      {
+        "id": "t19",
+        "expected": "technical_issue",
+        "actual": "account_access",
+        "correct": false,
+        "failure": null,
+        "raw": "account_access",
+        "stop": "stop"
+      },
+      {
+        "id": "t21",
+        "expected": "technical_issue",
+        "actual": "account_access",
+        "correct": false,
+        "failure": null,
+        "raw": "account_access",
+        "stop": "stop"
+      },
+      {
+        "id": "t22",
+        "expected": "technical_issue",
+        "actual": "account_access",
+        "correct": false,
+        "failure": null,
+        "raw": "account_access",
+        "stop": "stop"
+      },
+      {
+        "id": "t23",
+        "expected": "technical_issue",
+        "actual": "account_access",
+        "correct": false,
+        "failure": null,
+        "raw": "account_access",
+        "stop": "stop"
+      },
+      {
+        "id": "t24",
+        "expected": "technical_issue",
+        "actual": "account_access",
+        "correct": false,
+        "failure": null,
+        "raw": "account_access",
+        "stop": "stop"
+      }
+    ]
+  }
+}

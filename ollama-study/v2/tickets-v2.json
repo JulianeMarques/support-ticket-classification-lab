@@ -1,0 +1,98 @@
+[
+  {
+    "id": "t01",
+    "text": "I forgot my password and requested a reset link about twenty minutes ago, but nothing has shown up in my inbox or spam folder. I've tried the reset form three times now. Can you help me get back in?"
+  },
+  {
+    "id": "t02",
+    "text": "My account got locked after I mistyped my password a few times this morning. The message says to try again later but it's been six hours and I still can't sign in. I need access for work today."
+  },
+  {
+    "id": "t03",
+    "text": "Every time I log in it asks for the six-digit code it texts to my phone, but the SMS never arrives. My phone number is correct and I get other texts fine. I'm stuck at the verification step."
+  },
+  {
+    "id": "t04",
+    "text": "I replaced my phone over the weekend and my authenticator app didn't transfer, so I can't generate the two-factor codes anymore. I do still have access to my email. What's the process to prove it's me and get back into my account?"
+  },
+  {
+    "id": "t05",
+    "text": "The email on my account is an old address I no longer control, and the verification email you send goes there. I can answer any security questions you need. How do I move the account to my current email without being able to receive that confirmation?"
+  },
+  {
+    "id": "t06",
+    "text": "When I try to sign in it says no account exists for this email, which is strange because I've been using this same address for two years and I have receipts from you in that inbox. Did my account get deleted or merged somehow?"
+  },
+  {
+    "id": "t07",
+    "text": "My company set me up with single sign-on through our identity provider, but when I click the sign-in button I bounce back and forth between your page and the company login and never land in the app. My coworkers sign in fine with the same setup."
+  },
+  {
+    "id": "t08",
+    "text": "Support asked me to complete identity verification to recover my account and sent a link, but the link says it's expired as soon as I open it. I've requested it twice and each one expires before I can finish. Can you send a fresh one or extend the window?"
+  },
+  {
+    "id": "t09",
+    "text": "I was charged twice for my subscription this month. Two identical charges for $19.99 appear on my card statement on the 12th. I only have one account as far as I know. Please refund one of them."
+  },
+  {
+    "id": "t10",
+    "text": "I want to cancel my subscription before the next renewal on January 3rd. I clicked around the settings page but can't find where to turn off auto-renew. Please cancel it and confirm I won't be billed again."
+  },
+  {
+    "id": "t11",
+    "text": "My payment failed because my old credit card expired, and now my account is showing as past due. I tried adding the new card but the form rejected it twice even though the card works everywhere else. How do I update my payment method?"
+  },
+  {
+    "id": "t12",
+    "text": "Could you send me a copy of the invoice for my October payment? Our accounting department needs an itemized receipt with the tax breakdown and my company name on it, and I can only find a generic payment confirmation email."
+  },
+  {
+    "id": "t13",
+    "text": "I canceled my plan on November 20th and got a confirmation email, but I was still charged the full monthly amount on December 1st. I'd like that charge refunded and confirmation that nothing further will be billed."
+  },
+  {
+    "id": "t14",
+    "text": "If I downgrade from the Pro plan to the Basic plan in the middle of my billing cycle, what happens to the rest of the month I already paid for? Do I get a prorated credit or does the change only take effect at renewal?"
+  },
+  {
+    "id": "t15",
+    "text": "I signed up for the 14-day free trial and canceled on day ten, but my card still shows a pending charge for the full annual price. The trial page said I wouldn't be charged if I canceled in time. Please reverse this."
+  },
+  {
+    "id": "t16",
+    "text": "The total on my latest invoice doesn't match what the checkout page showed. Checkout said 45 euros and the invoice says 49.50. I assume it's VAT, but the invoice doesn't show any tax line item, so I can't expense it. Can you clarify or reissue it?"
+  },
+  {
+    "id": "t17",
+    "text": "Since the update yesterday the mobile app crashes about two seconds after it opens. I've restarted the phone and reinstalled the app and it still happens every time. I'm on a Pixel 7 with the latest Android version."
+  },
+  {
+    "id": "t18",
+    "text": "Changes I make on my laptop aren't syncing to my tablet. I edited a document on the web app this morning and six hours later the tablet still shows the old version. Both devices are online and signed into the same account."
+  },
+  {
+    "id": "t19",
+    "text": "The Export button on the reports page does nothing when I click it. No download starts, no error message, the page just sits there. I've tried Chrome and Firefox with the same result."
+  },
+  {
+    "id": "t20",
+    "text": "The dashboard has gotten really slow over the past week. Pages that used to load instantly now take 20 to 30 seconds, and sometimes they time out completely. My internet connection is fine on every other site."
+  },
+  {
+    "id": "t21",
+    "text": "When I export my data to CSV, any text with accented characters or emoji comes out as garbled symbols. The data looks correct inside the app. This breaks the reports I send to clients. Is there an encoding setting I'm missing?"
+  },
+  {
+    "id": "t22",
+    "text": "Push notifications stopped arriving on my phone about three days ago even though they're enabled both in the app settings and in the phone's system settings. Email notifications still come through. I've toggled everything off and on with no change."
+  },
+  {
+    "id": "t23",
+    "text": "The search feature finds the record I'm looking for sometimes and misses it other times, with the exact same search term. Refreshing and repeating the search gives different results. It feels like the index is only partially up to date."
+  },
+  {
+    "id": "t24",
+    "text": "In dark mode the text in the comments panel is light gray on a light background and basically unreadable. Switching to light mode fixes it, so it seems like the dark theme isn't applying to that panel. Screenshot attached if it helps."
+  }
+]

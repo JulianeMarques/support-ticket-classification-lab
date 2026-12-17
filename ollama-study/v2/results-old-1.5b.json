@@ -1,0 +1,221 @@
+{
+  "baseline": {
+    "correct": 17,
+    "total": 24,
+    "byClass": {
+      "account_access": 8,
+      "billing": 8,
+      "technical_issue": 1
+    },
+    "invalid": 0,
+    "callErrors": 0,
+    "misses": [
+      {
+        "id": "e03",
+        "expected": "technical_issue",
+        "actual": "account_access",
+        "correct": false,
+        "failure": null,
+        "raw": "account_access",
+        "stop": "stop"
+      },
+      {
+        "id": "e06",
+        "expected": "technical_issue",
+        "actual": "account_access",
+        "correct": false,
+        "failure": null,
+        "raw": "account_access",
+        "stop": "stop"
+      },
+      {
+        "id": "e07",
+        "expected": "technical_issue",
+        "actual": "account_access",
+        "correct": false,
+        "failure": null,
+        "raw": "account_access",
+        "stop": "stop"
+      },
+      {
+        "id": "e10",
+        "expected": "technical_issue",
+        "actual": "account_access",
+        "correct": false,
+        "failure": null,
+        "raw": "account_access",
+        "stop": "stop"
+      },
+      {
+        "id": "e13",
+        "expected": "technical_issue",
+        "actual": "account_access",
+        "correct": false,
+        "failure": null,
+        "raw": "account_access",
+        "stop": "stop"
+      },
+      {
+        "id": "e19",
+        "expected": "technical_issue",
+        "actual": "account_access",
+        "correct": false,
+        "failure": null,
+        "raw": "account_access",
+        "stop": "stop"
+      },
+      {
+        "id": "e22",
+        "expected": "technical_issue",
+        "actual": "account_access",
+        "correct": false,
+        "failure": null,
+        "raw": "account_access",
+        "stop": "stop"
+      }
+    ]
+  },
+  "revised": {
+    "correct": 19,
+    "total": 24,
+    "byClass": {
+      "account_access": 8,
+      "billing": 8,
+      "technical_issue": 3
+    },
+    "invalid": 0,
+    "callErrors": 0,
+    "misses": [
+      {
+        "id": "e06",
+        "expected": "technical_issue",
+        "actual": "account_access",
+        "correct": false,
+        "failure": null,
+        "raw": "account_access",
+        "stop": "stop"
+      },
+      {
+        "id": "e07",
+        "expected": "technical_issue",
+        "actual": "account_access",
+        "correct": false,
+        "failure": null,
+        "raw": "account_access",
+        "stop": "stop"
+      },
+      {
+        "id": "e17",
+        "expected": "technical_issue",
+        "actual": "account_access",
+        "correct": false,
+        "failure": null,
+        "raw": "account_access",
+        "stop": "stop"
+      },
+      {
+        "id": "e19",
+        "expected": "technical_issue",
+        "actual": "account_access",
+        "correct": false,
+        "failure": null,
+        "raw": "account_access",
+        "stop": "stop"
+      },
+      {
+        "id": "e22",
+        "expected": "technical_issue",
+        "actual": "account_access",
+        "correct": false,
+        "failure": null,
+        "raw": "account_access",
+        "stop": "stop"
+      }
+    ]
+  },
+  "described": {
+    "correct": 16,
+    "total": 24,
+    "byClass": {
+      "account_access": 8,
+      "billing": 8,
+      "technical_issue": 0
+    },
+    "invalid": 0,
+    "callErrors": 0,
+    "misses": [
+      {
+        "id": "e03",
+        "expected": "technical_issue",
+        "actual": "account_access",
+        "correct": false,
+        "failure": null,
+        "raw": "account_access",
+        "stop": "stop"
+      },
+      {
+        "id": "e06",
+        "expected": "technical_issue",
+        "actual": "account_access",
+        "correct": false,
+        "failure": null,
+        "raw": "account_access",
+        "stop": "stop"
+      },
+      {
+        "id": "e07",
+        "expected": "technical_issue",
+        "actual": "account_access",
+        "correct": false,
+        "failure": null,
+        "raw": "account_access",
+        "stop": "stop"
+      },
+      {
+        "id": "e10",
+        "expected": "technical_issue",
+        "actual": "account_access",
+        "correct": false,
+        "failure": null,
+        "raw": "account_access",
+        "stop": "stop"
+      },
+      {
+        "id": "e13",
+        "expected": "technical_issue",
+        "actual": "account_access",
+        "correct": false,
+        "failure": null,
+        "raw": "account_access",
+        "stop": "stop"
+      },
+      {
+        "id": "e17",
+        "expected": "technical_issue",
+        "actual": "account_access",
+        "correct": false,
+        "failure": null,
+        "raw": "account_access",
+        "stop": "stop"
+      },
+      {
+        "id": "e19",
+        "expected": "technical_issue",
+        "actual": "account_access",
+        "correct": false,
+        "failure": null,
+        "raw": "account_access",
+        "stop": "stop"
+      },
+      {
+        "id": "e22",
+        "expected": "technical_issue",
+        "actual": "account_access",
+        "correct": false,
+        "failure": null,
+        "raw": "account_access",
+        "stop": "stop"
+      }
+    ]
+  }
+}
