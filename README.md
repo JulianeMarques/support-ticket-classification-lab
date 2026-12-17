@@ -38,6 +38,8 @@ Both versions use the same 12 fictional holdout tickets, four per category. The 
 
 This was one local run on a small synthetic set. It is separate from the scripted offline demo and does not measure Claude API performance. See the [study, raw results and reproduction instructions](ollama-study/README.md).
 
+A [separate follow-up on 24 independently authored synthetic tickets](ollama-study/README.md#follow-up-three-prompts-december-16-2026) scored **19/24 baseline, 20/24 revised, and 18/24 described** with the same local model. Adding label descriptions did not improve on the revised prompt. The sample is small and synthetic; it does not establish general accuracy. No larger model or Claude API was measured in the follow-up.
+
 ## Compare the prompts with the Claude API
 
 The CLI reads `ANTHROPIC_API_KEY` and `ANTHROPIC_MODEL` from your environment. Set them outside the repository, using a model available to your account. Never put a real key in this repository. Live calls may incur API charges. The lab makes one request per ticket, per run, to the [Claude Messages API](https://platform.claude.com/docs/en/api/messages/create). Use synthetic tickets only. Do not send customer or company data.
